@@ -7,7 +7,9 @@ An open **Agent Skill** (`music-video`) for building **100% native, editable 16b
 ## Rendered Proofs (100% Native After Effects 2024, 16bpc, 0 Expression Errors)
 
 ### 1. Kinetic UI & Typography Mograph Edit (`1080×1080 @ 24fps`, 11.71s)
-Modular 6-scene AE 2024 project featuring Retina Chrome CDP UI plates, Three.js WebGL cel-shaded 3D Mazda RX-7 FD3S crane-up orbit, exact Newton-Raphson AE Cubic Bezier curves, circular battery-ring → Apple Watch match-cut, convex fisheye bulge (`Reverse=0`), 3D hinged flips, and crisp zero-smear macro Reminders whip-pans:
+Modular 6-scene AE 2024 remake study featuring Retina Chrome CDP UI plates, Three.js WebGL cel-shaded 3D Mazda RX-7 FD3S crane-up orbit, exact Newton-Raphson AE Cubic Bezier curves, circular battery-ring → Apple Watch match-cut, convex fisheye bulge (`Reverse=0`), 3D hinged flips, and crisp zero-smear macro Reminders whip-pans.
+
+> **Reference Source**: [Instagram Reel `Df1T5x7R5ge`](https://www.instagram.com/p/Df1T5x7R5ge/) by **[@motion_blend.mb](https://www.instagram.com/motion_blend.mb/)** / **@fxfront7**
 
 <p align="center">
   <a href="./assets/ig_mograph_1080sq24.mp4">
@@ -19,6 +21,8 @@ Modular 6-scene AE 2024 project featuring Retina Chrome CDP UI plates, Three.js 
   <a href="./assets/ig_mograph_1080sq24.mp4"><strong>▶ Watch Full 1080×1080 24fps MP4 (with Synced Audio, 4.08 MB)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/aoisaki01/music-video-skill/raw/main/assets/ig_mograph_1080sq24.mp4">⬇ Direct Download MP4</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/p/Df1T5x7R5ge/">↗ Original Reference</a>
 </p>
 
 <details>
@@ -31,7 +35,9 @@ Modular 6-scene AE 2024 project featuring Retina Chrome CDP UI plates, Three.js 
 </details>
 
 ### 2. True 2.5D Pop-Up Illustration Diorama (`1920×1080 @ 30fps`, 5.00s)
-`1,140px` physical Z-depth stage (`Z = +620` wide backdrop to `Z = -520` foreground bokeh), bottom-hinged cardboard `Rotate X` pop-up unfolds, sweeping `±14°` yaw / `±6°` pitch 3D camera orbit, volumetric 3D light shafts, and cinema rack-focus:
+`1,140px` physical Z-depth stage (`Z = +620` wide backdrop to `Z = -520` foreground bokeh), bottom-hinged cardboard `Rotate X` pop-up unfolds, sweeping `±14°` yaw / `±6°` pitch 3D camera orbit, volumetric 3D light shafts, and cinema rack-focus.
+
+> **Reference Source**: [Genshin Impact — Story Teaser: *"What Still Lies Unwritten"* (`iJkJXR6pV5U`, first 5s)](https://www.youtube.com/watch?v=iJkJXR6pV5U) by **HoYoverse / Genshin Impact**
 
 <p align="center">
   <a href="./assets/genshin_25d_1080p30.mp4">
@@ -43,6 +49,8 @@ Modular 6-scene AE 2024 project featuring Retina Chrome CDP UI plates, Three.js 
   <a href="./assets/genshin_25d_1080p30.mp4"><strong>▶ Watch Full 1920×1080 30fps MP4 (4.54 MB)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/aoisaki01/music-video-skill/raw/main/assets/genshin_25d_1080p30.mp4">⬇ Direct Download MP4</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/watch?v=iJkJXR6pV5U">↗ Original Reference</a>
 </p>
 
 <details>
@@ -94,6 +102,14 @@ git clone https://github.com/aoisaki01/music-video-skill.git
 - **Node.js 20+** and **Google Chrome / Chromium** (Retina HTML/CSS/SVG plates & WebGL 3D sequences)
 - **Python 3.10+** with `opencv-python`, `pillow`, and `numpy` (for `forensic_ref_audit.py` & `verify_remake_motion.py`)
 - **FFmpeg, FFprobe & yt-dlp** on `PATH`
+
+---
+
+## Credits & Attribution
+
+Rendered demos in `assets/` are non-commercial technical motion-study proofs demonstrating native AE 2024 skill workflows. All original concept/art/audio rights belong to their respective creators:
+- Kinetic UI Mograph Edit reference: [Instagram `Df1T5x7R5ge`](https://www.instagram.com/p/Df1T5x7R5ge/) — `@motion_blend.mb` / `@fxfront7`
+- 2.5D Pop-Up Diorama reference: [YouTube `iJkJXR6pV5U`](https://www.youtube.com/watch?v=iJkJXR6pV5U) — *Genshin Impact* (HoYoverse)
 
 ---
 
